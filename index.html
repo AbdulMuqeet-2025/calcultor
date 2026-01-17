@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="calculator">
+
+  <!-- DISPLAY -->
+  <div class="display">
+    <div class="previous" id="smallScreen"></div>
+    <div class="current" id="mainScreen">0</div>
+  </div>
+
+  <!-- BUTTONS -->
+  <div class="buttons">
+    <button class="gray" onClick="clearAll()">AC</button>
+    <button class="gray" onClick="deleteDigit()">Del</button>
+    <button class="gray" onClick="percentage()">%</button>
+    <button class="orange" onClick="setOperator('/')">÷</button>
+
+    <button onClick="addNumber('7')">7</button>
+    <button onClick="addNumber('8')">8</button>
+    <button onClick="addNumber('9')">9</button>
+    <button class="orange" onClick="setOperator('*')">×</button>
+
+    <button onClick="addNumber('4')">4</button>
+    <button onClick="addNumber('5')">5</button>
+    <button onClick="addNumber('6')">6</button>
+    <button class="orange" onClick="setOperator('-')">−</button>
+
+    <button onClick="addNumber('1')">1</button>
+    <button onClick="addNumber('2')">2</button>
+    <button onClick="addNumber('3')">3</button>
+    <button class="orange" onClick="setOperator('+')">+</button>
+
+    <button class="zero" onClick="addNumber('0')">0</button>
+    <button onClick="addNumber('.')">.</button>
+    <button class="orange" onClick="calculate()">=</button>
+  </div>
+
+</div>
+
+
+
+
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

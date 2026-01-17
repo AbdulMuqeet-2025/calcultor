@@ -1,0 +1,78 @@
+/* * {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+} */
+
+body {
+  background: #f2f2f2;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(../img/free-gradient-circle-background-edit-online.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.calculator {
+  width: 320px;
+  background: #ffffff5c;
+  border-radius: 32px;
+  padding: 20px;
+}
+
+/* DISPLAY */
+.display {
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.previous {
+  min-height: 20px;
+  font-size: 16px;
+  color: #888;
+}
+
+.current {
+  font-size: 48px;
+  font-weight: 600;
+}
+
+/* BUTTONS */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 0.5fr);
+  gap: 12px;
+}
+
+button {
+  height: 70px;
+  border-radius: 50% !important;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.1s;
+}
+
+/* Click + keyboard effect */
+button:active,
+button.active {
+  transform: scale(0.95);
+  filter: brightness(90%);
+}
+
+.gray {
+  background: #e0e0e0;
+  border-radius: 50%;
+}
+
+.orange {
+  background: #ff9f0a;
+  color: white;
+  border-radius: 50%;
+}
+
+.zero {
+  grid-column: span 2;
+  border-radius: 50px !important;
+}
